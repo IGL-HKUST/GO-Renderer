@@ -255,11 +255,17 @@ tests/                       Regression and release checks
 If you find GO-Renderer useful, please cite:
 
 ```bibtex
-@article{gu2026gorenderer,
-  title   = {GO-Renderer: Geometry-Guided Object Rendering for Controllable Video Generation},
-  author  = {Gu, Zekai and Dai, Bo and Fu, Yanwei and Wetzstein, Gordon and Tan, Ping},
-  journal = {arXiv preprint arXiv:2603.23246},
-  year    = {2026}
+@inproceedings{gu2026gorenderer,
+  title     = {{GO-Renderer: Generative Object Rendering with 3D-Aware Controllable Video Diffusion Models}},
+  author    = {Gu, Zekai and Feng, Shuoxuan and Wang, Yansong and Huang, Hanzhuo and Du, Zhongshuo and Zhao, Chengfeng and Ren, Chengwei and Wang, Peng and Liu, Yuan},
+  booktitle = {Computer Vision -- ECCV 2026},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {17034},
+  pages     = {615--633},
+  year      = {2026},
+  publisher = {Springer},
+  address   = {Cham},
+  doi       = {10.1007/978-3-032-37450-9_33}
 }
 ```
 
